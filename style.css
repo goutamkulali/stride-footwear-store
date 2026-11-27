@@ -1,0 +1,14 @@
+html { scroll-behavior: smooth; }
+.filter-btn {
+  padding: .5rem 1rem;
+  border-radius: 9999px;
+  font-size: .875rem;
+  font-weight: 500;
+  background: #e7e5e4;
+  color: #44403c;
+  transition: background .2s ease, color .2s ease;
+}
+.filter-btn:hover { background: #d6d3d1; }
+.filter-btn.active-filter { background: #1c1917; color: white; }
+.product-image { transition: transform .3s ease; }
+.product-image:hover { transform: scale(1.05); }
